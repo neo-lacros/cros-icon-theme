@@ -1,0 +1,10 @@
+# Generated output
+/out/
+build/
+*.o
+*.a
+*.so
+*.so.*
+# Python
+__pycache__/
+*.py[cod]
